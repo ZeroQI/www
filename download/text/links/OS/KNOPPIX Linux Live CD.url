@@ -1,0 +1,5 @@
+[DEFAULT]
+BASEURL=http://www.knoppix.org/
+[InternetShortcut]
+URL=http://www.knoppix.org/
+Modified=60CCF765E9CCC20100

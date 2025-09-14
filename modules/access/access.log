@@ -1,0 +1,28 @@
+2008/07/01 07:36:11,127.0.0.1, admin, 'admin' right required, 01.admin.Pages.php
+2008/07/01 07:41:20,127.0.0.1, admin, 'RSS' right required, 01-03.RSS.Dummy.php
+2008/07/01 07:41:20,127.0.0.1, admin, 'RSS' right required, 01-03.RSS.Dummy.php
+2008/07/01 07:41:21,127.0.0.1, admin, 'RSS' right required, 01-03.RSS.Dummy.php
+2008/07/01 07:41:34,127.0.0.1, admin, 'RSS' right required, 01-03.RSS.Dummy.php
+2008/07/01 07:42:04,127.0.0.1, admin, 'RSS' right required, 01-03.RSS.Dummy.php
+2008/07/01 07:55:05,127.0.0.1, admin, 'chat' right required, 03-05.chat.Messenger.php
+2008/07/01 07:55:06,127.0.0.1, admin, 'chat' right required, 03-05.chat.Messenger.php
+2008/07/01 07:55:10,127.0.0.1, admin, 'chat' right required, 03-05.chat.Messenger.php
+2008/07/01 07:55:21,127.0.0.1, admin, 'chat' right required, 03-05.chat.Messenger.php
+2008/07/07 19:55:44,127.0.0.1, admin, 'view' right required, 03-05.view.Messenger.php
+2011/03/20 19:04:10,127.0.0.1, admin, 'view' right required, 03.view.Messenger.php
+2013/09/04 16:46:10,163.244.62.181, admin, Bad PASSWORD, 01.admin.Pages.php
+2013/09/04 16:46:16,163.244.62.181, admin, 'admin' right required, 01.admin.Pages.php
+2014/03/20 10:31:33,163.244.62.183, admin, Bad PASSWORD, 01.admin.Pages.php
+2014/03/20 10:31:38,163.244.62.183, admin, 'admin' right required, 01.admin.Pages.php
+2025/09/10 17:16:05,192.168.1.51, admin, 'admin' right required, 02-02.admin.Accounts.php
+2025/09/10 17:16:18,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 17:18:01,192.168.1.51, admin, 'admin' right required, 02-02.admin.Accounts.php
+2025/09/10 17:18:17,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 17:18:35,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 17:18:57,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 17:19:08,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 17:23:18,192.168.1.51, admin, 'admin' right required, 02-01.admin.News feed.php
+2025/09/10 18:03:12,192.168.1.51, admin, 'admin' right required, 01.admin.Administration.php
+2025/09/11 22:38:39,192.168.1.51, admin, 'admin' right required, 01.admin.CMS Administration.php
+2025/09/11 22:42:18,192.168.1.51, admin, 'admin' right required, 01.admin.CMS Administration.php
+2025/09/12 20:40:12,192.168.1.51, admin, 'RSS' right required, 01-04.RSS.Forum.php

@@ -1,0 +1,11 @@
+Letter,Status,Color
+O,online,green
+R,Research,orange
+T,Training,Black
+D,Dispatch,blue
+E,Escalation,lightgreen
+M,Meeting,Black
+B,Break,darkgray
+H,Holliday,darkgray
+S,Sick,gray
+N,Not present,

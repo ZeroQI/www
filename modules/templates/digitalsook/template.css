@@ -1,0 +1,39 @@
+/**************************************************************************************************/
+/* IE layers - http://msdn.microsoft.com/workshop/author/dhtml/reference/properties/haslayout.asp */
+/**************************************************************************************************/
+body                  { background: white url(_background.gif) fixed 0 0 repeat;
+                        font: 12px verdana,sans-serif white;
+                        margin:1em; border:0; padding:0;
+			scrollbar-base-color:#Fe9500; 
+                      }
+/*** ***/
+#sidebar              { float:left; width:12em;  /*IE reverse padding bug - activate layer*/
+                        margin:0em 1em 1em 0; /*border: 1px solid #000000; padding:1em;*/ }
+#sidebar ul           { margin:0; padding:0; list-style:none; border: 1px solid black; }
+#sidebar li           { margin:0; padding:0; display: inline; }
+#sidebar a            { margin:0; padding:0 6px 0 6px;   height:2em; line-height:2em;display:block; /*side*/ }
+#sidebar a.menu2      { color: black; }
+#sidebar a:hover      { color:#CC4400; text-decoration:underline }
+
+/*** ***/
+#main                 { margin: 0em 0 1em 13em; padding: 0em 0.6em 0em 0.6em; /*IE reverse padding bug - activate layer:*/ zoom:1; }
+#main div.title a     { color:#ccccff; }
+#main table.div.title { font-size:16px; color:#ba5100; font-family: Impact, Arial, Helvetica ; line-height: 100%; font-weight: normal;
+	         background: #Fe9500; border:1px solid #000000; border-left: 1px solid #FFFFFF; border-top:1px solid #FFFFFF;
+                 spacing:2; padding:2; }
+#main div.content     { bborder: 3px solid #907200; color:#ba5100; padding: 0.5em;  background:#ffc53a; }
+#main td.div.content  { font-size:16px; color:  white; font-family:Arial; line-height: 100%; font-weight: normal;
+			background:#ffc53a; border:1px solid #ba5100; border-left: 1px solid #907200; border-top:1px solid #907200; padding: 5px; spacing:0px }
+#main table           { border: 3px solid #907200; color:white; width:100%; }
+#main div table       { border:0; width:auto; background:transparent;  _filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(enabled=false); zoom:1; }
+
+/*** ***/
+a                     { color: blue; text-decoration:none; }
+#main a       img     { border:2px solid black; margin:0.2em; }
+#main a:hover img     { border:2px solid red; zoom:1; }
+input,select,textarea { color: white; background:#90A0D0; }
+
+
+#sidebox,        #sidebar .menubox  { background: #FE9500; border-bottom: solid 1px #907200; border-left: solid 1px #EEDDDD; border-right: solid 1px #907200; border-top: solid 1px #EEDDDD; padding: 0px 3px 4px 3px; }
+#sidebox-title,  #sidebar .title    { text-align:left; font-family: Impact; font-size: 13pt; line-height: 1em;   color:#BA5100; margin: 0 0 2px 0; }
+#sidebox-yellow, #sidebar ul        { background: #FFC539; border-bottom: solid 1px #000000; border-left: solid 1px #000000; border-right: solid 1px #000000; border-top: solid 1px #000000; padding: 3px 1px 4px 2px; }

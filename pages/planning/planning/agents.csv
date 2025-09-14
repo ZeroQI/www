@@ -1,0 +1,30 @@
+Nom Prenom,Extension,Mail,Groups,Line1;Line2;Line3...
+Fannon John,32945,john.fannon@hp.com,A,225;138;139;381
+Papoz Olivier,33508,olivier.papoz@hp.com,A,225;138;139;381
+Auzepy Jean louis,32098,jean-louis.auzepi@hp.com,B,183;475;480
+Beillevert Owen,32110,owen.beillevert@hp.com,B,138;139;183;225;473;475
+Couet Jean Philippe,32090,jean-philippe.couet@hp.com,B,183;475;480
+Guyard Vincent,31166,vincent.guyard@hp.com,B,183;475;473;480
+Higgins Jonathan,33466,jonathan.higgins@hp.com,B,183;225;350;473;138;139;480
+Melly Edouard,32077,edouard.melly@hp.com,B,183;475;480
+Patane Roberto,32352,roberto.patane@hp.com,B,183;350;475;473;480
+Eisenbarth Alexandre,32136,alexandre.eisenbarth@hp.com,C,380;134;128;136;204;382
+Gautry Nicolas,32017,nicolas.gautry@hp.com,C,380;134;204;382
+Krahl Michael,32368,michael.krahl@hp.com,C,350;128;204
+Lamothe Claude,32021,claude.lamothe@hp.com,C,128;204
+Le Grand Arnaud,32308,arnaud.legrand@hp.com,C,380;128;204;382
+LePessec Gautier,33614,gautier.lepessec@hp.com,C,350;380;128;136;204;382
+Ferraro Marcello,32093,marcello.ferraro@hp.com,C,128;204;382
+Megaro Alberto,31052,alberto.megaro@hp.com,C,380;134;128;204;382
+Beaujon Cedric,31042,cedric.beaujon@hp.com,D,183;475
+Beaulieu Teddy,33035,teddy.beaulieu@hp.com,D,475;183
+Brisson Benjamin,32022,Benjamin.brisson@hp.com,D,475;183
+Carret Nicolas,31063,nicolas.carret@hp.com,D,475;183
+Delettre Thomas,31137,thomas.delettre@hp.com,D,475;183
+Doucet Jerome,32026,jerome.doucet@hp.com,D,475;183;473
+Gazagnoles Patrick,32094,patrick.gazagnoles@hp.com,D,475;183
+Grondin Laurent,32027,laurent.grondin@hp.com,D,128;204
+Mohamedi Hocine,33464,hocine.mohamedi@hp.com,D,128;136;204
+Nicol Joachim,31194,joachim.nicol@hp.com,D,183;475;473;480;138
+Remus Joel,32025,joel.remus@hp.com,D,475;183
+Seisen Fabien,31148,fabien.seisen@hp.com,D,475;183

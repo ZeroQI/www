@@ -1,0 +1,70 @@
+ID;PWXL;N;E
+P;PGeneral
+P;P0
+P;P0.00
+P;P#,##0
+P;P#,##0.00
+P;P#,##0;;\-#,##0
+P;P#,##0;;[Red]\-#,##0
+P;P#,##0.00;;\-#,##0.00
+P;P#,##0.00;;[Red]\-#,##0.00
+P;P"$"#,##0;;\-"$"#,##0
+P;P"$"#,##0;;[Red]\-"$"#,##0
+P;P"$"#,##0.00;;\-"$"#,##0.00
+P;P"$"#,##0.00;;[Red]\-"$"#,##0.00
+P;P0%
+P;P0.00%
+P;P0.00E+00
+P;P##0.0E+0
+P;P#\ ?/?
+P;P#\ ??/??
+P;Pdd/mm/yyyy
+P;Pdd\-mmm\-yy
+P;Pdd\-mmm
+P;Pmmm\-yy
+P;Ph:mm\ AM/PM
+P;Ph:mm:ss\ AM/PM
+P;Phh:mm
+P;Phh:mm:ss
+P;Pdd/mm/yyyy\ hh:mm
+P;Pmm:ss
+P;Pmm:ss.0
+P;P@
+P;P[h]:mm:ss
+P;P_-"$"* #,##0_-;;\-"$"* #,##0_-;;_-"$"* "-"_-;;_-@_-
+P;P_-* #,##0_-;;\-* #,##0_-;;_-* "-"_-;;_-@_-
+P;P_-"$"* #,##0.00_-;;\-"$"* #,##0.00_-;;_-"$"* "-"??_-;;_-@_-
+P;P_-* #,##0.00_-;;\-* #,##0.00_-;;_-* "-"??_-;;_-@_-
+P;FArial;M200
+P;FArial;M200
+P;FArial;M200
+P;FArial;M200;SB
+P;EArial;M200
+F;P0;DG0G8;M255
+B;Y3;X4;D0 0 2 3
+O;S;D;V0;K47;G100 0.001
+F;W1 1 5
+F;W2 2 20
+F;W3 3 70
+F;W4 4 20
+F;P0;FG0C;SDM4;Y1;X1
+C;N;K"NN0"
+F;P0;FG0C;SDM4;X2
+C;N;K"Rubrique"
+F;P0;FG0C;SDM4;X3
+C;N;K"Astuce"
+F;P0;FG0C;SDM4;X4
+C;N;K"Auteur"
+F;P3;FI0R;Y2;X1
+C;N;K38
+F;P30;FG0L;X2
+C;N;K"ChaNCines"
+F;P30;FG0L;X3
+C;N;K"AccNBeder NAa chaque caractNAere d'une chaNCine"
+F;P30;FG0C;X4
+C;N;K""
+C;Y3;X1;N
+C;X2;N
+C;X3;N;K"http://www.phpinfo.net/articles/article_sylk.html"
+C;X4;N
+E

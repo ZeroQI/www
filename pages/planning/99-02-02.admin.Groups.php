@@ -1,0 +1,1 @@
+<?php admin_csv("$SECTION/planning/groups.csv",1,0,","); ?>

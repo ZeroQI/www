@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version='0.91' xml:base='???'>
+<channel>
+   <title>Sujet test</title>
+   <description>zzz</description>
+   <pubdate>2025-09-11 Thu, 23h18</pubdate>
+   <author>'ZeroQI' benjamin.brisson@gmail.com</author>
+   <link>http://zeroqi.i234.me/www/pages/01.Public/forum/test/board.htm</link>
+   <guid>2025-09-11 Thu, 23h18.htm</guid>
+   <category>1</category>
+
+<item>
+<title>Re: Sujet test</title>
+<description>test 666</description>
+<pubdate>2025-09-12 Fri, 01h52</pubdate>
+<author>'ZeroQI' benjamin.brisson@gmail.com</author>
+<link>http://zeroqi.i234.me/www/pages/01.Public/forum/test/2025-09-11 Thu, 23h18.htm.htm</link>
+<guid>2025-09-11 Thu, 23h18.htm.htm</guid>
+</item>
+
+<item>
+<title>Re: Sujet test</title>
+<description>Test 666 +2</description>
+<pubdate>2025-09-12 Fri, 01h52</pubdate>
+<author>'ZeroQI' benjamin.brisson@gmail.com</author>
+<link>http://zeroqi.i234.me/www/pages/01.Public/forum/test/2025-09-11 Thu, 23h18.htm.htm</link>
+<guid>2025-09-11 Thu, 23h18.htm.htm</guid>
+</item>
+
+<item>
+<title>Re: Sujet test</title>
+<description>Test 666 +3</description>
+<pubdate>2025-09-12 Fri, 02h37</pubdate>
+<author>'ZeroQI' benjamin.brisson@gmail.com</author>
+<link>http://zeroqi.i234.me/www/pages/01.Public/forum/Forum1/2025-09-11 Thu, 23h18.htm.htm</link>
+<guid>2025-09-11 Thu, 23h18.htm.htm</guid>
+</item>
+
+<item>
+<title>Re: Sujet test</title>
+<description>Test 666 +4</description>
+<pubdate>2025-09-12 Fri, 02h42</pubdate>
+<author>'ZeroQI' benjamin.brisson@gmail.com</author>
+<link>http://zeroqi.i234.me/www/pages/01.Public/forum/Forum1/2025-09-11 Thu, 23h18.htm.htm</link>
+<guid>2025-09-11 Thu, 23h18.htm.htm</guid>
+</item>
+
+<item>
+<title>Re: Sujet test</title>
+<description>Test 666 +5</description>
+<pubdate>2025-09-12 Fri, 02h43</pubdate>
+<author>'ZeroQI' benjamin.brisson@gmail.com</author>
+<link>http://zeroqi.i234.me/www/pages/01.Public/forum/Forum1/2025-09-11 Thu, 23h18.htm.htm</link>
+<guid>2025-09-11 Thu, 23h18.htm.htm</guid>
+</item>
+
+</channel>
+</rss>
